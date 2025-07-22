@@ -1,3 +1,7 @@
+## Runtime Requirements
+- [F4SE/VR](https://f4se.silverlock.org/)
+- [VR Address Library for F4SEVR Plugins](https://www.nexusmods.com/fallout4/mods/64879)
+
 ## Development Requirements
 - [CMake](https://cmake.org/)
 - [Vcpkg](https://github.com/microsoft/vcpkg)
