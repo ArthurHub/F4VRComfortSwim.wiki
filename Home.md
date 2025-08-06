@@ -1,5 +1,6 @@
 Fallout 4 VR mod for underwater swimming using controllers thumbsticks.
 
+
 ## Runtime Requirements
 
 - [Fallout 4 VR Script Extender (F4SEVR)](https://f4se.silverlock.org/)
@@ -14,9 +15,19 @@ Fallout 4 VR mod for underwater swimming using controllers thumbsticks.
 - Configurable swimming speed per movement direction.
 - Diving bug fix that throws the player deep underwater.
 
+
 ## Configuration
 
 See `%Documents%\My Games\Fallout4VR\Mods_Config\F4VRComfortSwim\F4VRComfortSwim.ini`
+
+
+## Logs
+
+- For collecting F4VR crash log you need [Buffout 4 NG](https://www.nexusmods.com/fallout4/mods/64880) mod.  
+- Logs are found in `%USERPROFILE%\Documents\My Games\Fallout4VR\F4SE`  
+  - `crash-<date time>.log` for crash logs
+  - `F4VRComfortSwim.log` for mod logs
+- **Bonus points** if you set `iLogLevel = 0` in FRIK.ini before reproducing the crash for more debug logs.
 
 
 ## Support
